@@ -64,4 +64,7 @@ window.pkp = Object.assign(PkpLoad, window.pkp || {}, {
 		SubmissionWizardPage,
 		DashboardPage,
 	},
+	components: {
+		SmartUploader: () => import('@/components/SmartUploader/SmartUploader.vue'),
+	},
 });
